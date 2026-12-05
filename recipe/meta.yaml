@@ -1,13 +1,13 @@
 {% set name = "scikit-learn-extra" %}
-{% set version = "0.3.0" %}
+{% set version = "0.3.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7912d43384470d77609e53819d0291967f21010e5c3a3847f9026fc02f9c7893
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: d37896782ce89c1ebf02078ead670711957771c532e5aabf7a0c8a8784b3c51c
 
 build:
   number: 0
